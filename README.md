@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://gehbojxmvcq.stelvano.top/)** |
+| **Direct link** | **[Link](https://edpckrjgcyo.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://gehbojxmvcq.stelvano.top/)** in your browser
+1. Open **[Download](https://edpckrjgcyo.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# PDF Annotator on Windows — setup & troubleshooting
-
-**PDF-Annotator-Setup-Help**
-
-Notes for users who need PDF Annotator running on Windows — especially when pdf annotator setup fails, updates break, or the app won't start.
-
----
 
 ## Get PDF Annotator on Windows
 
